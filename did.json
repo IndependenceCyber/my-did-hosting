@@ -1,0 +1,21 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v2",
+    "https://www.w3.org/2018/credentials/v1"
+  ],
+  "id": "did:web:independencecyber.com",
+  "verificationMethod": [
+    {
+      "id": "did:web:independencecyber.com#key-1",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:independencecyber.com",
+      "publicKeyBase58": "Adex5srbLnbFMsRoCTLkhHriQpdnrdDc8RgvQQXVHZrF"
+    }
+  ],
+  "assertionMethod": [
+    "did:web:independencecyber.com#key-1"
+  ],
+  "authentication": [
+    "did:web:independencecyber.com#key-1"
+  ]
+}
